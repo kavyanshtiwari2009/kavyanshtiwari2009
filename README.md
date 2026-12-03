@@ -28,7 +28,7 @@ AI/ML • Full Stack Developer • Software Engineer
 
 ---
 
-## 👩‍💻 About Me
+## 👨‍💻 About Me
 
 I'm **Kavyansh Tiwari**,a first-year **Computer Science Engineering (AI & ML)** student who is just beginning my journey in **Artificial Intelligence, Machine Learning, Full-Stack Development, and Backend Systems**.
 
